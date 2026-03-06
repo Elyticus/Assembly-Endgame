@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  box-sizing: border-box;
+  background-color: rgb(33, 44, 75);
+  color: whitesmoke;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.game-status {
+  max-width: 350px;
+  width: 100%;
+  text-align: center;
+  border-radius: 5px;
+  color: whitesmoke;
+  margin-inline: max(1rem, (100% - 500px)/2);
+}
+
+.farewell-message {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.farewell {
+  background-color: #7a5ea7;
+  border: 1px dashed #323232;
+}
+
+section.game-status.won {
+  background-color: #10a95b;
+}
+
+section.game-status.lost {
+  background-color: #ba2a2a;
+}
+
+h2 {
+  margin-bottom: 0;
+}
+
+.languages {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 400px;
+  margin: 0;
+  padding: 2em;
+  gap: 0.3em;
+}
+
+.language-item {
+  padding: 0.3em;
+  margin: 0;
+  border-radius: 3px;
+}
+
+.letter {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(35, 35, 35);
+  border-bottom: 1px solid whitesmoke;
+}
+
+.letter-conatiner {
+  display: flex;
+  gap: 0.2em;
+}
+
+.keyLetter {
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  padding: 0.8em;
+  border: 2px solid whitesmoke;
+  border-radius: 3px;
+  background-color: rgb(229, 198, 22);
+  transition: all 0.2s ease-in;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+p.language-item.lost {
+  position: relative;
+}
+
+.missed-letter {
+  color: #ec5d49;
+}
+
+p.language-item.lost::before {
+  content: "💀";
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  font-size: 0.85rem;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 3px;
+}
+
+.correct {
+  background-color: #10a95b;
+}
+
+.wrong {
+  background-color: #ec5d49;
+}
+
+.keyLetter:hover {
+  background-color: rgb(56, 161, 210);
+}
+
+.keys-container {
+  max-width: 400px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-top: 2em;
+}
+
+.new-game {
+  cursor: pointer;
+  margin-top: 2em;
+  padding: 0.7em 2.5em;
+  background-color: rgb(52, 227, 230);
+  border-radius: 5px;
+  border: none;
+}
